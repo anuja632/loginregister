@@ -1,0 +1,132 @@
+/* Home.css */
+.home-container {
+  position: relative;
+  height: 100vh;
+  background: url('https://i.pinimg.com/736x/70/05/f3/7005f311ba76b4ada33262427dcd3d72.jpg') center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.overlay {
+  background-color: rgba(0, 0, 0, 0.6);
+  padding: 50px;
+  text-align: center;
+  border-radius: 12px;
+  color: #fff;
+}
+
+h1 {
+  margin-bottom: 30px;
+  font-size: 3rem;
+}
+
+.home-subtitle {
+  margin: 20px 0 40px 0;
+  font-size: 1.25rem;
+  color: #f0f0f0;
+  line-height: 1.6;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+.buttons {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+/* Remove underline from all buttons/links */
+.buttons a {
+  text-decoration: none; /* No underline normally */
+}
+
+/* Optional: also ensure hover doesn't add it */
+.buttons a:hover {
+  text-decoration: none; /* No underline on hover */
+}
+
+/* From Uiverse.io by Shakil-Babu */ 
+.greenbtn {
+ background-color: #00BFA6;
+ padding: 14px 40px;
+ color: #fff;
+ text-transform: uppercase;
+ letter-spacing: 2px;
+ cursor: pointer;
+ border-radius: 10px;
+ border: 2px dashed #00BFA6;
+ box-shadow: rgba(50, 50, 93, 0.25) 0px 2px 5px -1px, rgba(0, 0, 0, 0.3) 0px 1px 3px -1px;
+ transition: .4s;
+}
+
+.greenbtn span:last-child {
+ display: none;
+}
+
+.greenbtn:hover {
+ transition: .4s;
+ border: 2px dashed #00BFA6;
+ background-color: #fff;
+ color: #00BFA6;
+}
+
+.greenbtn:active {
+ background-color: #87dbd0;
+}
+
+
+.beautiful-button {
+  position: relative;
+  display: inline-block;
+  background: linear-gradient(to bottom, #1b1c3f, #4a4e91);
+  color: white;
+  font-family: "Segoe UI", sans-serif;
+  font-weight: bold;
+  font-size: 18px;
+  border: none;
+  border-radius: 30px;
+  padding: 14px 28px;
+  cursor: pointer;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  text-decoration: none; /* Remove underline for links */
+  transition: all 0.3s ease-in-out; /* Smooth hover transition */
+}
+
+/* Hover animation with smooth color change */
+.beautiful-button:hover {
+  background: linear-gradient(to bottom, #ffffff, #e0e0e0); /* Gradient to white/gray */
+  color: #1b1c3f; /* Dark text */
+  transform: translateY(-2px); /* Slight lift */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25); /* Stronger shadow */
+}
+
+/* Click animation */
+.beautiful-button:active {
+  transform: scale(0.95);
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* Shimmer animation */
+@keyframes button-shimmer {
+  0% {
+    background-position: left top;
+  }
+
+  100% {
+    background-position: right bottom;
+  }
+}
+
+/* Particle animation */
+@keyframes button-particles {
+  0% {
+    background-position: left top;
+  }
+
+  100% {
+    background-position: right bottom;
+  }
+}

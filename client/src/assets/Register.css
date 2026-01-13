@@ -1,0 +1,119 @@
+/* ===== PAGE BACKGROUND ===== */
+.register-container {
+  height: 100vh;
+  background-image: url('https://i.pinimg.com/736x/86/e6/36/86e636952f7614168b76fa6777b3960c.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* ===== GLASS OVERLAY ===== */
+.register-overlay {
+  background-color: rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  padding: 40px;
+  border-radius: 22px;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.6);
+}
+
+/* ===== REGISTER CARD ===== */
+.register-card {
+  background-color: #ffffff;
+  padding: 32px 26px;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 450px;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.25);
+  animation: slideUp 0.6s ease-in-out;
+}
+
+/* ===== CARD ANIMATION ===== */
+@keyframes slideUp {
+  from {
+    transform: translateY(35px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* ===== TITLE ===== */
+.register-title {
+  text-align: center;
+  font-size: 2.1rem;
+  margin-bottom: 25px;
+  color: #4a4e91;
+  font-weight: 700;
+}
+
+/* ===== INPUTS ===== */
+.form-control {
+  border-radius: 10px;
+}
+
+.form-control:focus {
+  box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25);
+  border-color: #667eea;
+}
+
+/* ===== REGISTER BUTTON ===== */
+.register-btn {
+  background: linear-gradient(to right, #667eea, #764ba2);
+  color: #ffffff !important;
+  font-weight: bold;
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  letter-spacing: 1px;
+  transition: all 0.3s ease-in-out;
+}
+
+.register-btn:hover {
+  background: linear-gradient(to right, #764ba2, #667eea);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.35);
+}
+
+/* ===== SUCCESS MESSAGE ===== */
+.success-message {
+  text-align: center;
+  padding: 25px;
+  color: #2e7d32;
+}
+
+.success-message p {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+/* ===== GO TO LOGIN BUTTON ===== */
+.go-login-btn {
+  display: inline-block;
+  background: linear-gradient(to right, #667eea, #764ba2);
+  color: #ffffff;
+  font-weight: bold;
+  padding: 12px 28px;
+  border-radius: 12px;
+  text-decoration: none;
+  transition: all 0.3s ease-in-out;
+}
+
+.go-login-btn:hover {
+  background: linear-gradient(to right, #764ba2, #667eea);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.35);
+  text-decoration: none;
+}
+
+/* ===== ALERT FIX ===== */
+.alert {
+  border-radius: 10px;
+}
